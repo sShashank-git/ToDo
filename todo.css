@@ -1,37 +1,65 @@
-body{
-    text-align: center;
-    margin-top: 50px;
-}
-#div1 {
-    text-align: center;
-    flex: content;
-    border: 2px solid grey;
-    border-radius: 10px;
-    border-left-width: 50px;
-    border-right-width: 15px;
-    /* max-width: 500px; */
-}
-#taskInput{
-    border-radius: 10px;
-    border: 2px solid black;
-}
-button{
-    border: 2px solid rgb(12, 54, 179);
-    border-radius: 15px;
-    background-color: blue;
-    color: antiquewhite;
-    padding: 10px;
-    cursor: pointer;
-}
-li{
-    list-style: none;
-    margin: 10px;
-}
+
 input{
     padding: 10px;
     width: 200px;
 }
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+#div1 {
+    background-color: white;
+
+    padding: 25px;
+    width: 400px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+#taskInput {
+    width: 70%;
+
+    padding: 10px;
+
+    border: 1px solid #ccc;
+    border-radius: 10px;
+
+    outline: none;
+}
+button {
+    background-color: #2563eb;
+
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 10px 15px;
+
+    cursor: pointer;
+}
+li {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #f9f9f9;
+
+    padding: 10px;
+
+    margin-top: 10px;
+
+    border-radius: 10px;
+}
 .mark {
     text-decoration: line-through;
-    color:grey;
+    opacity: 0.6;
 }
