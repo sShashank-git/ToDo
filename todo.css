@@ -9,6 +9,7 @@ body{
     border-radius: 10px;
     border-left-width: 50px;
     border-right-width: 15px;
+    /* max-width: 500px; */
 }
 #taskInput{
     border-radius: 10px;
